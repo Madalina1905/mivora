@@ -128,5 +128,34 @@
   <footer id="contact">
     © 2026 MIVORA. ALL RIGHTS RESERVED.
   </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script>
+const SUPABASE_URL = "ΒΑΛΕ_ΕΔΩ_ΤΟ_PROJECT_URL";
+const SUPABASE_KEY = "ΒΑΛΕ_ΕΔΩ_ΤΟ_PUBLISHABLE_KEY";
+
+const mivoraDB = window.supabase.createClient(
+  SUPABASE_URL,
+  SUPABASE_KEY
+);
+
+// Έλεγχος σύνδεσης
+async function testMivoraConnection() {
+  const { data, error } = await mivoraDB
+    .from("profiles")
+    .select("id")
+    .limit(1);
+
+  if (error) {
+    console.error("MIVORA connection error:", error.message);
+    return;
+  }
+
+  console.log("MIVORA connected successfully!");
+}
+
+testMivoraConnection();
+</script>
 </body>
 </html>
