@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111111">
+  <title>MIVORA | Discover Your Style</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #111;
+      color: #fff;
+      font-family: Arial, sans-serif;
+    }
+    header {
+      padding: 28px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #333;
+    }
+    .logo {
+      font-size: 30px;
+      letter-spacing: 8px;
+      font-weight: bold;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 25px;
+      font-size: 13px;
+      letter-spacing: 2px;
+    }
+    .hero {
+      min-height: 75vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px 20px;
+      background: linear-gradient(135deg,#242424,#111,#302b27);
+    }
+    .hero p {
+      letter-spacing: 6px;
+      color: #c9ad8b;
+      font-size: 12px;
+      margin-bottom: 25px;
+    }
+    h1 {
+      font-size: clamp(55px,12vw,110px);
+      letter-spacing: 12px;
+      margin-bottom: 20px;
+    }
+    .hero h2 {
+      font-size: 17px;
+      font-weight: normal;
+      letter-spacing: 4px;
+      margin-bottom: 35px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 16px 35px;
+      border: 1px solid #c9ad8b;
+      color: white;
+      text-decoration: none;
+      letter-spacing: 3px;
+      font-size: 12px;
+    }
+    .about {
+      padding: 90px 20px;
+      text-align: center;
+      max-width: 750px;
+      margin: auto;
+    }
+    .about h2 {
+      letter-spacing: 5px;
+      margin-bottom: 25px;
+    }
+    .about p {
+      color: #bbb;
+      line-height: 1.9;
+    }
+    footer {
+      text-align: center;
+      padding: 30px;
+      border-top: 1px solid #333;
+      color: #999;
+      font-size: 12px;
+      letter-spacing: 2px;
+    }
+    @media(max-width:600px) {
+      header { flex-direction: column; gap: 20px; }
+      nav a { margin: 0 7px; font-size: 10px; }
+      h1 { letter-spacing: 5px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">MIVORA</div>
+    <nav>
+      <a href="#home">HOME</a>
+      <a href="#about">ABOUT</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <p>WELCOME TO THE WORLD OF</p>
+      <h1>MIVORA</h1>
+      <h2>YOUR STYLE. YOUR IDENTITY.</h2>
+      <a class="btn" href="#about">DISCOVER MORE</a>
+    </section>
+
+    <section class="about" id="about">
+      <h2>ABOUT MIVORA</h2>
+      <p>
+        Discover MIVORA — a modern vision of style,
+        elegance and individuality. Express yourself
+        with confidence. Be unique. Be unforgettable.
+      </p>
+    </section>
+  </main>
+
+  <footer id="contact">
+    © 2026 MIVORA. ALL RIGHTS RESERVED.
+  </footer>
+</body>
+</html>
